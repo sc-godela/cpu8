@@ -51,8 +51,8 @@ cpu8/
 | 0 | basic_gates + testbench | Done, tests pass |
 | 1 | cpu_pkg (constants, types) | Done |
 | 2 | ALU + testbench | Done, 11/11 tests pass |
-| 3 | Register file | |
-| 4 | Program counter | |
+| 3 | Register file | Done, 13/13 tests pass |
+| 4 | Program counter | Done, 10/10 tests pass |
 | 5 | Instruction register | |
 | 6 | Program ROM | |
 | 7 | Data RAM | |
